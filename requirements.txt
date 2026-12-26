@@ -1,0 +1,17 @@
+# The notebooks were run in Google Colab, which already has most of these packages.
+# The setup and code cells install the rest.
+transformers==5.24.1
+torch
+datasets
+accelerate
+bitsandbytes
+scikit-learn
+gensim
+nltk
+pandas
+pyarrow
+statsmodels
+scipy
+matplotlib
+joblib
+gdown

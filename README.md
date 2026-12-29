@@ -27,8 +27,9 @@ All models are tested on the same 4,550 articles.
 |---|---|---|---|
 | [202603624_Task1.ipynb](notebooks/202603624_Task1.ipynb) | Data preparation, TF-IDF models, AraBERT, comparison, error analysis, tests on other newspapers, limitations | T4 GPU | about 30 min |
 | [202603624_LLM.ipynb](notebooks/202603624_LLM.ipynb) | Task 1 with a prompted LLM (Qwen2.5-7B-Instruct) | T4 GPU | about 10 min |
-| [202603624_Task2.ipynb](notebooks/202603624_Task2.ipynb) | Topic modelling with LDA | CPU | about 10 min |
-| [202603624_Extension.ipynb](notebooks/202603624_Extension.ipynb) | Extra work: trained on Arabic, tested on English | T4 GPU | about 5 min |
+| [202603624_Task2.ipynb](notebooks/202603624_Task2.ipynb) | Task 2 (Option D): topic modelling with LDA | CPU | about 10 min |
+| [202603624_Extension.ipynb](notebooks/202603624_Extension.ipynb) | Part F (extra challenging work): trained on Arabic, tested on English | T4 GPU | about 5 min |
+| [202603624_Demo.ipynb](notebooks/202603624_Demo.ipynb) | The trained models on a few sample articles, used in the demo video | T4 GPU | about 10 min |
 
 ## How to run
 
@@ -42,7 +43,7 @@ The data and the model weights are not in this repository. `scripts/pack_files.p
 ## Data and models
 
 - **SANAD** (Einea, Elnagar & Al Debsi, 2019), CC BY 4.0: https://data.mendeley.com/datasets/57zpx667y9
-- **BBC News** (Greene & Cunningham, 2006), used only for testing. The BBC owns the copyright of the articles: https://huggingface.co/datasets/SetFit/bbc-news
+- **BBC News** (Greene & Cunningham, 2006), used only for the English test and for one English SVM to compare with. The BBC owns the copyright of the articles: https://huggingface.co/datasets/SetFit/bbc-news
 - **AraBERT:** https://huggingface.co/aubmindlab/bert-base-arabertv02
 - **XLM-RoBERTa:** https://huggingface.co/FacebookAI/xlm-roberta-base
 - **Qwen2.5-7B-Instruct:** https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
